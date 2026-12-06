@@ -1,10 +1,23 @@
 [package]
-name = "rastertoal1035"
-version = "0.1.0"
+name = "sharp-al1035"
+version = "0.2.0"
 edition = "2021"
-description = "Native Linux CUPS raster filter for Sharp AL-1035 (Avision AVGDI + JBIG1)"
+description = "Native Linux CUPS raster filter and flatbed scanner CLI for Sharp AL-1035"
 license = "MIT"
+
+[features]
+default = ["scanner"]
+scanner = ["dep:rusb", "dep:image"]
+
+[dependencies]
+rusb = { version = "0.9", optional = true }
+image = { version = ">=0.25.0, <=0.25.6", default-features = false, features = ["png", "jpeg", "pnm", "tiff"], optional = true }
 
 [[bin]]
 name = "rastertoal1035"
 path = "src/main.rs"
+
+[[bin]]
+name = "al1035-scan"
+path = "src/bin/al1035-scan.rs"
+required-features = ["scanner"]
