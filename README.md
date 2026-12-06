@@ -1,4 +1,4 @@
-# sharp-al1035-cups
+# sharp-al1035-linux
 
 Native Linux **CUPS raster filter (`rastertoal1035`)**, PPD, and **flatbed scanner CLI (`al1035-scan`)** for the **Sharp AL-1035 / AL-1035WH** monochrome laser multifunction printer & color scanner (USB `04dd:9390`).
 
