@@ -1,0 +1,10 @@
+[package]
+name = "rastertoal1035"
+version = "0.1.0"
+edition = "2021"
+description = "Native Linux CUPS raster filter for Sharp AL-1035 (Avision AVGDI + JBIG1)"
+license = "MIT"
+
+[[bin]]
+name = "rastertoal1035"
+path = "src/main.rs"
